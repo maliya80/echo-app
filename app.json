@@ -2,10 +2,16 @@
   "expo": {
     "name": "Протокол ЭхоКГ",
     "slug": "echo-app",
+    "owner": "maliya80s-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "android": {
       "package": "com.maliya80.echoapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "6a33ddca-7171-44b0-8069-f4e38723953b"
+      }
     }
   }
 }

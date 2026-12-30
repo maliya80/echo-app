@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Протокол ЭхоКГ",
+    "slug": "echo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.maliya80.echoapp"
+    }
+  }
+}
